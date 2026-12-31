@@ -1,0 +1,31 @@
+/* The few MSP430FR5994 registers used here. Addresses follow the TI device description. */
+#include <stdint.h>
+#define R16(a) (*(volatile uint16_t *) (a))
+#define R8(a)  (*(volatile uint8_t *) (a))
+#define PM5CTL0    R16(0x0130)
+#define FRCTL0     R16(0x0140)
+#define SYSRSTIV   R16(0x019E)
+#define REFCTL0    R16(0x01B0)
+#define TA0CTL     R16(0x0340)
+#define TA0R       R16(0x0350)
+#define UCA0CTLW0  R16(0x05C0)
+#define UCA0BRW    R16(0x05C6)
+#define UCA0MCTLW  R16(0x05C8)
+#define UCA0TXBUF  R16(0x05CE)
+#define UCA0IFG    R16(0x05DC)
+#define ADC12CTL0  R16(0x0800)
+#define ADC12CTL1  R16(0x0802)
+#define ADC12CTL2  R16(0x0804)
+#define ADC12CTL3  R16(0x0806)
+#define ADC12IFGR0 R16(0x080C)
+#define ADC12MCTL0 R16(0x0820)
+#define ADC12MEM0  R16(0x0860)
+/* ports: base 0x200 + 0x20 per pair, odd port = +0, even port = +1; PJ at 0x320 */
+#define PORT(n)    (0x0200u + (((n) - 1u) >> 1) * 0x20u + (((n) - 1u) & 1u))
+#define PxOUT(b)   R8((b) + 0x02)
+#define PxDIR(b)   R8((b) + 0x04)
+#define PxREN(b)   R8((b) + 0x06)
+#define PxSEL0(b)  R8((b) + 0x0A)
+#define PxSEL1(b)  R8((b) + 0x0C)
+/* factory calibration (datasheet, device descriptor table) */
+#define TLV_CAL    0x1A16u /* gain, offset, T30/T85 for 1.2 V, 2.0 V and 2.5 V: 8 words */

@@ -1,0 +1,678 @@
+datatype: Experiment
+comment: 'Shepherd Nova ID: 34fa92d3-633e-4bcf-acfd-8a79d08c0e23'
+created: '2026-12-31T13:03:21.668283+05:30'
+parameters:
+  name: voltage_sweep_full
+  description: null
+  comment: On-chip temperature against supply voltage
+  email_results: true
+  sys_logging:
+    kernel: true
+    time_sync: true
+    sheep: true
+    sys_util: true
+    sync_offset_threshold: 1.0e-05
+    ignore_unrelated_errors: true
+  time_start: '2026-12-31T06:47:38.473000Z'
+  duration: PT44M
+  target_configs:
+  - target_IDs:
+    - 2
+    - 4
+    - 5
+    - 8
+    - 10
+    - 11
+    - 12
+    - 13
+    custom_IDs: null
+    energy_env:
+      id: 149159995
+      name: synthetic_ramps_alt_3300mV_0mV_50mV_10000ms_10mA
+      description: Alternating down- and up-ramps (down first) between 3.300 V and
+        0.000 V with constant current of 0.010 A. A single ramp takes 660 s (50 mV
+        steps, each held for 10000 ms).
+      comment: created with extra\eenv_generator\ivtraces_ramps.py
+      created: '2026-12-28T15:29:20.531000Z'
+      updated_last: '2026-12-28T15:29:20.531000Z'
+      deprecated: null
+      owner: Ingmar
+      group: NES_Lab
+      visible2group: true
+      visible2all: true
+      sw_ver: 2026.12.2
+      energy_profiles:
+      - data_path: \var\shepherd\content\eenv\nes_lab\synthetic_ramps\alt_3300mV_0mV_50mV_10000ms_10mA.h5
+        data_type: ivsample
+        data_2_copy: false
+        duration: 3960.0
+        energy_Ws: 65.34000000000003
+        valid: true
+        repetitions_ok: true
+      metadata:
+        direction: alt
+        voltage_max_V: 3.3
+        voltage_min_V: 0.0
+        voltage_step_V: 0.05
+        time_step_s: 10.0
+        ramp_duration_s: 660.0
+        current_A: 0.01
+      rescale_factor: 1.0
+      time_start_offset: 0
+      modifications: []
+    virtual_source:
+      id: 1010
+      name: direct
+      description: Direct feed-through of energy environment with no converter (allows
+        on-off-patters)
+      comment: null
+      created: '2022-12-12T12:12:12Z'
+      updated_last: '2022-12-12T12:12:12Z'
+      deprecated: null
+      owner: Ingmar
+      group: NES Lab
+      visible2group: true
+      visible2all: true
+      sw_ver: 2026.12.5
+      enable_boost: false
+      enable_buck: false
+      enable_feedback_to_hrv: false
+      interval_startup_delay_drain_ms: 0.0
+      harvester:
+        id: 1001
+        name: direct
+        description: Disables harvesting, even for ivcurve-input
+        comment: null
+        created: '2022-12-12T12:12:12Z'
+        updated_last: '2022-12-12T12:12:12Z'
+        deprecated: null
+        owner: Ingmar
+        group: NES Lab
+        visible2group: true
+        visible2all: true
+        sw_ver: 2026.12.5
+        algorithm: neutral
+        samples_n: 8
+        voltage_mV: 2500.0
+        voltage_min_mV: 0.0
+        voltage_max_mV: 5000.0
+        current_limit_uA: 50000.0
+        voltage_step_mV: 714.2857142857143
+        setpoint_n: 0.7
+        interval_ms: 100.0
+        duration_ms: 0.1
+        rising: true
+        enable_linear_extrapolation: true
+        wait_cycles: 0
+        cutout_cycles: 0
+        enable_automatic_cutout: false
+      V_input_max_mV: 10000.0
+      I_input_max_mA: 4200.0
+      V_input_drop_mV: 0.0
+      R_input_mOhm: 0.0
+      storage: null
+      V_intermediate_enable_output_threshold_mV: 1.0
+      V_intermediate_disable_output_threshold_mV: 0.0
+      interval_check_thresholds_ms: 0.0
+      V_pwr_good_enable_threshold_mV: 2800.0
+      V_pwr_good_disable_threshold_mV: 2200.0
+      immediate_pwr_good_signal: true
+      C_output_uF: 1.0
+      V_output_log_gpio_threshold_mV: 1400.0
+      V_input_boost_threshold_mV: 0.0
+      V_intermediate_max_mV: 10000.0
+      LUT_input_efficiency:
+      - - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+      - - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+      - - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+      - - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+      - - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+      - - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+      - - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+      - - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+      - - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+      - - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+      - - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+      - - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+      LUT_input_V_min_log2_uV: 0
+      LUT_input_I_min_log2_nA: 1
+      V_output_mV: 2400.0
+      V_buck_drop_mV: 0.0
+      LUT_output_efficiency:
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      LUT_output_I_min_log2_nA: 1
+    target_delays: null
+    firmware1:
+      id: 56898594
+      name: voltage_sweep_nrf52.elf
+      description: null
+      comment: null
+      created: '2026-12-31T12:14:09.189000Z'
+      updated_last: '2026-12-31T12:14:09.189000Z'
+      deprecated: null
+      owner: null
+      group: null
+      visible2group: false
+      visible2all: false
+      sw_ver: 2026.12.5
+      mcu:
+        name: nRF52
+        description: MCU with RF, 802.15.4, Bluetooth v5.0, 2.4GHz
+        comment: null
+        platform: nRF52
+        core: nRF52840
+        prog_protocol: SWD
+        prog_voltage: 3.0
+        prog_datarate: 500000
+        fw_name_default: nrf52_deep_sleep
+      data: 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
+      data_type: elf
+      data_hash: ec761f2e2919eaa75554e5d42a17c6f5907f5be4c2a35d0ceb15b50a
+      data_2_copy: false
+    firmware2:
+      id: 34677646
+      name: voltage_sweep_msp430.elf
+      description: null
+      comment: null
+      created: '2026-12-31T12:14:09.189000Z'
+      updated_last: '2026-12-31T12:14:09.189000Z'
+      deprecated: null
+      owner: null
+      group: null
+      visible2group: false
+      visible2all: false
+      sw_ver: 2026.12.5
+      mcu:
+        name: MSP430FR
+        description: 16MHz Ultra-Low-Pwr MCU with 256 KB FRAM
+        comment: null
+        platform: MSP430
+        core: MSP430FR5994
+        prog_protocol: SBW
+        prog_voltage: 3.0
+        prog_datarate: 500000
+        fw_name_default: msp430_deep_sleep
+      data: KLUv/WA8I6UoAEZ/5k2wVNmMATy81KnNSfzi2ze+Y0LQRN83ITM/7P/OSus00t+5QJH8CCe8Qruf1IACt52osqaOKfaVjm6vRSGIdnbs2d9NJXMMG/wvaSMhKcoA0wDWADqgSeqF6A5okqxywXHVEu65d/Fqjtp5ns15fpXzlI9mCjflPH1w2MmRU8y+q/Kz9G4brKrn2Xa0hrx6trnlgQf0tjOBrYxY2dkrikLZdM9KFK8BpzvJ/ZINpybilbeEaO2qVbVrm2pR7ak1yfItuuGWeUMiE8VMrno70kPw6xDNttjJ/bLG/a6RkTYc+6alFSYI7eZRF9ZAHJh+jLYs3aOuyijOU8m5U1Ma43p6U3pXzFFfv/rLU3//f4CKmH8/PfHqo2maMphvPAQ44tdRD7qnQgTGk4FJQgS2hEGwbpGzy1rv5bMrgcWx8noW5+Z2TNmFxUtLBb2Uq/OHls8feEw4Ew+Lh3XDkmVaDVh/8WZwqXm9a9e+N/xu+GyOoZnF8qJSpuvMJkySqyxtRK0XS8rUUa6PKoE2d62T/LqAXQNTjVJ+smviGCw1SpFjZ+Uh+RQ/W6ZLkhUCSxx4JcCu6di42DJlZ+zGspZ5ecNvyk2YC0q8OMCK+gvTX1X9bq5PuYRmvDKO+tBunl7IRaWt/tjNdBZdAm2qrBs21FQ0Ryup6pdTrFEhN6W3meeXBjnMQBPnG6D90F7eBDKarEZ7aSMxiRxqeDHQv2Lw/anpH2CE/f7rbyDqYuNwqDWQ5SCz8rMaQbD6GV7QS+mrZdBNoEG42WohdnEzGf51EMEYeYflTYRJy7ta2RVF61+q0VzZd1amNKvV/AM8gnTzAffxhHaFm+EW4Gh0rE53Mrtm3RyjzbEysmWesC42x8ZoczlXCJ3K/WM8kmK76WJkxxqxPZaZhYAFnle4mfsZxum5U8670/Ow3XQxosMyYvVeu9Z7WiE7BaehI9b9AkiUai4AKp6NGv/vrMAxulRf6lcVpN89inr1R3GWUiWXTHqbnO/GZkfHZ/PgBod3g9P7MQZ9tdEIvI8RmSHoExJ9Q6GR/rAIBBLpZPDC3xDpCwp/F9JDoGGPr/45vkb+6qRvSBOLx2As/uifcIj81USa6EvWSOPxQRlN/PkcWSd7gL/aZ0PSx8cYRBrr4FCD7MkkUPZf/RPSwzp5lL0GGtayFs6TH7VJsAr1xE0lRryklJGAYkfXPtEXg4SQuncAy+D0PG/A4oxq+2NZLIDRqIFcZ5AhmQlERJIkyXCAzBANbZYDMoOSxw0ZJCKjICoo1D+2NgNQrk7QjlpWCnOLx13bvg72T9DAgMbjq0gdHtfDO1Lpct4E9K6CFmiStrVsEB7YzzV5nZgXQcTuWeN1fdwdw4N3mjYVmQK5NGGMYCofbCKbyctXQMacgJUy76Q6GmejZQU9EQJmk6Bf0iLJog2eygysuQ3SApJtBn4jd3F8MO1jorOFymbVzXEhZ2KyDCZUx7hzj9hQM4pFmk0nNOy0GM0+o8whFqSBeBg5aR5mYLB2Vs9VZBiA0fS0x3fE/ELeTS9p5JbbKayvemAVGDK6QEaNHiYffKwMixDSS2xeaJfIHc1pUIBrHHGISbGa+CuX1enBNnuTxz8vThj6UFTfTdbfr1rEkSx8jb9cV5YCa99mrzZqvO/9Sx38U3i6fAB7SEhHq8hiqk6OLsu/m9uCOFG5U/mrq+bg+MHcsZBcmOdnENrQjteOmwT8Pw65tCAgtwc=
+      data_type: elf
+      data_hash: 1a010aad3e5575535483beeb6a0540a8716bfe0af16bb43e7a048dea
+      data_2_copy: false
+    power_tracing:
+      intermediate_voltage: false
+      delay: PT0S
+      duration: null
+      only_power: false
+      samplerate: 1000
+    gpio_tracing: null
+    gpio_actuation: null
+    uart_logging:
+      baudrate: 115200
+      bytesize: 8
+      stopbits: 1.0
+      parity: N
+  - target_IDs:
+    - 14
+    - 19
+    custom_IDs: null
+    energy_env:
+      id: 22546617
+      name: synthetic_static_3300mV_10mA
+      description: Virtual Bench Power Supply, 3.300 V, 0.010 A
+      comment: created with extra\eenv_generator\ivtraces_static.py
+      created: '2026-12-28T14:34:13.385000Z'
+      updated_last: '2026-12-28T14:34:13.385000Z'
+      deprecated: null
+      owner: Ingmar
+      group: NES_Lab
+      visible2group: true
+      visible2all: true
+      sw_ver: 2026.12.2
+      energy_profiles:
+      - data_path: \var\shepherd\content\eenv\nes_lab\synthetic_static\3300mV_10mA.h5
+        data_type: ivsample
+        data_2_copy: false
+        duration: 14400.0
+        energy_Ws: 475.199999999919
+        valid: true
+        repetitions_ok: true
+      metadata:
+        voltage_V: 3.3
+        current_A: 0.01
+      rescale_factor: 1.0
+      time_start_offset: 0
+      modifications: []
+    virtual_source:
+      id: 1010
+      name: direct
+      description: Direct feed-through of energy environment with no converter (allows
+        on-off-patters)
+      comment: null
+      created: '2022-12-12T12:12:12Z'
+      updated_last: '2022-12-12T12:12:12Z'
+      deprecated: null
+      owner: Ingmar
+      group: NES Lab
+      visible2group: true
+      visible2all: true
+      sw_ver: 2026.12.5
+      enable_boost: false
+      enable_buck: false
+      enable_feedback_to_hrv: false
+      interval_startup_delay_drain_ms: 0.0
+      harvester:
+        id: 1001
+        name: direct
+        description: Disables harvesting, even for ivcurve-input
+        comment: null
+        created: '2022-12-12T12:12:12Z'
+        updated_last: '2022-12-12T12:12:12Z'
+        deprecated: null
+        owner: Ingmar
+        group: NES Lab
+        visible2group: true
+        visible2all: true
+        sw_ver: 2026.12.5
+        algorithm: neutral
+        samples_n: 8
+        voltage_mV: 2500.0
+        voltage_min_mV: 0.0
+        voltage_max_mV: 5000.0
+        current_limit_uA: 50000.0
+        voltage_step_mV: 714.2857142857143
+        setpoint_n: 0.7
+        interval_ms: 100.0
+        duration_ms: 0.1
+        rising: true
+        enable_linear_extrapolation: true
+        wait_cycles: 0
+        cutout_cycles: 0
+        enable_automatic_cutout: false
+      V_input_max_mV: 10000.0
+      I_input_max_mA: 4200.0
+      V_input_drop_mV: 0.0
+      R_input_mOhm: 0.0
+      storage: null
+      V_intermediate_enable_output_threshold_mV: 1.0
+      V_intermediate_disable_output_threshold_mV: 0.0
+      interval_check_thresholds_ms: 0.0
+      V_pwr_good_enable_threshold_mV: 2800.0
+      V_pwr_good_disable_threshold_mV: 2200.0
+      immediate_pwr_good_signal: true
+      C_output_uF: 1.0
+      V_output_log_gpio_threshold_mV: 1400.0
+      V_input_boost_threshold_mV: 0.0
+      V_intermediate_max_mV: 10000.0
+      LUT_input_efficiency:
+      - - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+      - - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+      - - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+      - - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+      - - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+      - - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+      - - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+      - - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+      - - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+      - - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+      - - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+      - - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+        - 1.0
+      LUT_input_V_min_log2_uV: 0
+      LUT_input_I_min_log2_nA: 1
+      V_output_mV: 2400.0
+      V_buck_drop_mV: 0.0
+      LUT_output_efficiency:
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      LUT_output_I_min_log2_nA: 1
+    target_delays: null
+    firmware1:
+      id: 207009012
+      name: voltage_sweep_nrf52.elf
+      description: null
+      comment: null
+      created: '2026-12-31T12:14:09.190000Z'
+      updated_last: '2026-12-31T12:14:09.190000Z'
+      deprecated: null
+      owner: null
+      group: null
+      visible2group: false
+      visible2all: false
+      sw_ver: 2026.12.5
+      mcu:
+        name: nRF52
+        description: MCU with RF, 802.15.4, Bluetooth v5.0, 2.4GHz
+        comment: null
+        platform: nRF52
+        core: nRF52840
+        prog_protocol: SWD
+        prog_voltage: 3.0
+        prog_datarate: 500000
+        fw_name_default: nrf52_deep_sleep
+      data: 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
+      data_type: elf
+      data_hash: ec761f2e2919eaa75554e5d42a17c6f5907f5be4c2a35d0ceb15b50a
+      data_2_copy: false
+    firmware2:
+      id: 167984583
+      name: voltage_sweep_msp430.elf
+      description: null
+      comment: null
+      created: '2026-12-31T12:14:09.190000Z'
+      updated_last: '2026-12-31T12:14:09.190000Z'
+      deprecated: null
+      owner: null
+      group: null
+      visible2group: false
+      visible2all: false
+      sw_ver: 2026.12.5
+      mcu:
+        name: MSP430FR
+        description: 16MHz Ultra-Low-Pwr MCU with 256 KB FRAM
+        comment: null
+        platform: MSP430
+        core: MSP430FR5994
+        prog_protocol: SBW
+        prog_voltage: 3.0
+        prog_datarate: 500000
+        fw_name_default: msp430_deep_sleep
+      data: KLUv/WA8I6UoAEZ/5k2wVNmMATy81KnNSfzi2ze+Y0LQRN83ITM/7P/OSus00t+5QJH8CCe8Qruf1IACt52osqaOKfaVjm6vRSGIdnbs2d9NJXMMG/wvaSMhKcoA0wDWADqgSeqF6A5okqxywXHVEu65d/Fqjtp5ns15fpXzlI9mCjflPH1w2MmRU8y+q/Kz9G4brKrn2Xa0hrx6trnlgQf0tjOBrYxY2dkrikLZdM9KFK8BpzvJ/ZINpybilbeEaO2qVbVrm2pR7ak1yfItuuGWeUMiE8VMrno70kPw6xDNttjJ/bLG/a6RkTYc+6alFSYI7eZRF9ZAHJh+jLYs3aOuyijOU8m5U1Ma43p6U3pXzFFfv/rLU3//f4CKmH8/PfHqo2maMphvPAQ44tdRD7qnQgTGk4FJQgS2hEGwbpGzy1rv5bMrgcWx8noW5+Z2TNmFxUtLBb2Uq/OHls8feEw4Ew+Lh3XDkmVaDVh/8WZwqXm9a9e+N/xu+GyOoZnF8qJSpuvMJkySqyxtRK0XS8rUUa6PKoE2d62T/LqAXQNTjVJ+smviGCw1SpFjZ+Uh+RQ/W6ZLkhUCSxx4JcCu6di42DJlZ+zGspZ5ecNvyk2YC0q8OMCK+gvTX1X9bq5PuYRmvDKO+tBunl7IRaWt/tjNdBZdAm2qrBs21FQ0Ryup6pdTrFEhN6W3meeXBjnMQBPnG6D90F7eBDKarEZ7aSMxiRxqeDHQv2Lw/anpH2CE/f7rbyDqYuNwqDWQ5SCz8rMaQbD6GV7QS+mrZdBNoEG42WohdnEzGf51EMEYeYflTYRJy7ta2RVF61+q0VzZd1amNKvV/AM8gnTzAffxhHaFm+EW4Gh0rE53Mrtm3RyjzbEysmWesC42x8ZoczlXCJ3K/WM8kmK76WJkxxqxPZaZhYAFnle4mfsZxum5U8670/Ow3XQxosMyYvVeu9Z7WiE7BaehI9b9AkiUai4AKp6NGv/vrMAxulRf6lcVpN89inr1R3GWUiWXTHqbnO/GZkfHZ/PgBod3g9P7MQZ9tdEIvI8RmSHoExJ9Q6GR/rAIBBLpZPDC3xDpCwp/F9JDoGGPr/45vkb+6qRvSBOLx2As/uifcIj81USa6EvWSOPxQRlN/PkcWSd7gL/aZ0PSx8cYRBrr4FCD7MkkUPZf/RPSwzp5lL0GGtayFs6TH7VJsAr1xE0lRryklJGAYkfXPtEXg4SQuncAy+D0PG/A4oxq+2NZLIDRqIFcZ5AhmQlERJIkyXCAzBANbZYDMoOSxw0ZJCKjICoo1D+2NgNQrk7QjlpWCnOLx13bvg72T9DAgMbjq0gdHtfDO1Lpct4E9K6CFmiStrVsEB7YzzV5nZgXQcTuWeN1fdwdw4N3mjYVmQK5NGGMYCofbCKbyctXQMacgJUy76Q6GmejZQU9EQJmk6Bf0iLJog2eygysuQ3SApJtBn4jd3F8MO1jorOFymbVzXEhZ2KyDCZUx7hzj9hQM4pFmk0nNOy0GM0+o8whFqSBeBg5aR5mYLB2Vs9VZBiA0fS0x3fE/ELeTS9p5JbbKayvemAVGDK6QEaNHiYffKwMixDSS2xeaJfIHc1pUIBrHHGISbGa+CuX1enBNnuTxz8vThj6UFTfTdbfr1rEkSx8jb9cV5YCa99mrzZqvO/9Sx38U3i6fAB7SEhHq8hiqk6OLsu/m9uCOFG5U/mrq+bg+MHcsZBcmOdnENrQjteOmwT8Pw65tCAgtwc=
+      data_type: elf
+      data_hash: 1a010aad3e5575535483beeb6a0540a8716bfe0af16bb43e7a048dea
+      data_2_copy: false
+    power_tracing:
+      intermediate_voltage: false
+      delay: PT0S
+      duration: null
+      only_power: false
+      samplerate: 1000
+    gpio_tracing: null
+    gpio_actuation: null
+    uart_logging:
+      baudrate: 115200
+      bytesize: 8
+      stopbits: 1.0
+      parity: N
+  lib_ver: 2026.12.5

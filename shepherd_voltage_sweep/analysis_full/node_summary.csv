@@ -1,0 +1,11 @@
+node,role,nrf_readings,nrf_starts,msp430_boots_seen,damaged_lines
+2,ramp,2565,3,3,0
+4,ramp,2566,3,3,0
+5,ramp,2526,3,3,0
+8,ramp,2566,3,3,0
+10,ramp,2526,3,3,0
+11,ramp,2566,3,3,0
+12,ramp,2566,3,3,0
+13,ramp,2566,3,3,0
+14,control,5286,1,1,0
+19,control,5286,1,1,0
